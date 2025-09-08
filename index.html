@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💕 給最愛的你 💕</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- 背景愛心動畫 -->
+        <div class="hearts-container">
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+        </div>
+
+        <!-- 主要內容 -->
+        <div class="main-content">
+            <div class="welcome-message">
+                <h1 class="title">💕 咕嚕嚕 💕</h1>
+                <p class="subtitle">搞鬼抽抽樂</p>
+            </div>
+
+            <div class="love-message">
+                <p class="message-text">
+                    咕嚕嚕1周年快樂 ❤️
+                </p>
+            </div>
+
+            <!-- 抽獎區塊 -->
+            <div class="lottery-section">
+                <button id="drawButton" class="draw-button">抽獎</button>
+                <button id="resetButton" class="reset-button" disabled>重置抽獎</button>
+                <p class="lottery-note">共有 6 個選項，按下按鈕隨機抽出一個獎項</p>
+                <div id="lotteryResult" class="lottery-result" aria-live="polite"></div>
+            </div>
+
+            <!-- 抽獎記錄區塊 -->
+            <div class="history-section">
+                <h3>抽獎記錄</h3>
+                <ul id="historyList" class="history-list" aria-live="polite"></ul>
+            </div>
+
+            <!-- 照片展示區（僅保留圖片，不顯示標題文字） -->
+            <div class="photo-gallery">
+                <div class="photo-container">
+                    <img src="photo1.jpg" alt="我們的回憶" style="max-width: 100%; border-radius: 10px; margin: 10px;">
+                </div>
+            </div>
+
+
+        </div>
+
+        <!-- 移除原本驚喜彈窗 -->
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
